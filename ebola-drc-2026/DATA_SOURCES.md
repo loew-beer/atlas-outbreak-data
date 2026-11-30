@@ -3,7 +3,7 @@ title: "Ebola DRC 2026 — data sources"
 project: ebola-drc-2026
 type: sources
 generated_by: sources_list.py
-updated: 2026-11-29 07:00 UTC
+updated: 2026-11-30 06:00 UTC
 ---
 
 # Data sources — Ebola (Bundibugyo) DRC 2026
@@ -63,19 +63,27 @@ Published snapshots only; definitions differ by source, so they are not joined i
 | PARTNERS trial (MBP134, remdesivir) | Enrolling since 2026-07-02; no results published |  | [Science](https://www.science.org/content/article/first-ever-treatment-trial-ebola-bundibugyo-kicks-congo) |
 | Ervebo ring-vaccination trial (cross-protection) | Phase 3, 70,000 doses made available; no efficacy results published. Evidence for cross-protection is limited |  | [Al Jazeera; medRxiv meta-analysis](https://www.aljazeera.com/news/2026/8/7/ebola-cases-top-4000-in-drc-as-who-urges-ervebo-vaccine-trial) |
 
-## Reviewed literature and reports (78 approved)
+## Reviewed literature and reports (86 approved)
 
 Found by the twice-weekly scan (UN News, MSF, Europe PMC) and approved by a person before use.
 
+- 2026-11-26: [Ebola disease survivors share their stories](https://www.msf.org/ebola-disease-survivors-share-their-stories) — MSF
+- 2026-11-26: [DR Congo: Peacekepers step up civilian protection amid fighting in Ituri](https://news.un.org/feed/view/en/story/2026/11/1168883) — UN News
+- 2026-11-25: [Ebola virus-based antibody products cross-neutralize 2026 Bundibugyo virus glycoprotein](https://doi.org/10.1038/s41564-026-02563-5) — Nature microbiology
 - 2026-11-25: [Short-term changes following Ebola prevention training among Chinese Nationals in the Democratic Republic of the Congo: a single-group pre-post evaluation](https://doi.org/10.1186/s41182-026-01122-2) — Tropical medicine and health
 - 2026-11-24: [DR Congo: Concern for trapped Ebola workers as violence against women and girls deepens](https://news.un.org/feed/view/en/story/2026/11/1168865) — UN News
 - 2026-11-23: [Heavy fighting in Ituri traps DR Congo Ebola responders: WHO](https://news.un.org/feed/view/en/story/2026/11/1168858) — UN News
+- 2026-11-20: [Potential Neurotropism of Epidemic and Pandemic Viruses: Are We Prepared?](https://doi.org/10.3390/v18111292) — Viruses
 - 2026-11-20: [Bundibugyo virus disease outbreak in the Democratic Republic of the Congo and Uganda at day 100: an ESCMID Emerging Infections Subcommittee update](https://doi.org/10.1016/j.cmi.2026.10.042) — Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases
 - 2026-11-18: [Slow to see, slower to stop-Bundibugyo virus disease in 2026](https://doi.org/10.1016/j.lanmic.2026.101593) — The Lancet. Microbe
 - 2026-11-18: [Beyond human cases: reducing Ebola spillover risk in the Democratic Republic of the Congo](https://doi.org/10.1186/s44263-026-00334-2) — BMC global and public health
+- 2026-11-17: [Beyond Viral Pathogenesis: Climate Change, Zoonotic Spillover, and the Evolving Epidemiology of Viral Hemorrhagic Fevers](https://doi.org/10.3390/pathogens15111208) — Pathogens (Basel, Switzerland)
+- 2026-11-17: [World News in Brief: Ebola cases double in DR Congo, chemical exposure starts before birth, Türk concern over EU-Rwanda transfer plan](https://news.un.org/feed/view/en/story/2026/11/1168827) — UN News
 - 2026-11-17: [Viral persistence and post-acute outcomes following high-consequence negative-sense RNA virus infections](https://doi.org/10.1080/21505594.2026.2757948) — Virulence
 - 2026-11-16: [Situation Analysis of the 17th Ebola Disease Outbreak Caused by Bundibugyo Virus in the Democratic Republic of the Congo: Feasibility and Acceptability of a Ring-Based Infection-Prevention and -Control Approach](https://doi.org/10.3390/idr18060135) — Infectious disease reports
 - 2026-11-16: [Evaluation of published Filovirus RT-PCR assays for the detection of Bundibugyo virus, 2026](https://doi.org/10.1016/j.jcv.2026.106025) — Journal of clinical virology : the official publication of the Pan American Society for Clinical Virology
+- 2026-11-12: [Travelers and Human-Animal Pathogen Transmission: A One Health Review of Zoonotic and Reverse Zoonotic Diseases](https://doi.org/10.3390/tropicalmed11110323) — Tropical medicine and infectious disease
+- 2026-11-10: [Ebola: IOM urges wider surveillance beyond formal routes in DR Congo](https://news.un.org/feed/view/en/story/2026/11/1168781) — UN News
 - 2026-11-09: [A Clearer Strategy for Responding to the Ebola Bundibugyo Outbreak Is Needed](https://doi.org/10.3390/vaccines14110965) — Vaccines
 - 2026-11-05: [National Ebola preparedness policy architecture and health system readiness in the Democratic Republic of the Congo and Uganda: a scoping review anchored in the 2026 Bundibugyo outbreak](https://doi.org/10.1186/s40249-026-01521-x) — Infectious diseases of poverty
 - 2026-11-05: [Two new Ebola vaccines to join DR Congo clinical trial](https://news.un.org/feed/view/en/story/2026/11/1168742) — UN News
