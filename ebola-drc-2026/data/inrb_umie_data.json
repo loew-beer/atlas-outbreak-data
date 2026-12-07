@@ -980,6 +980,13 @@
       "date": "2026-12-04",
       "new_confirmed": 51,
       "new_suspected": 0
+    },
+    {
+      "date": "2026-12-05",
+      "new_confirmed": 12758,
+      "new_suspected": 0,
+      "source_note": "CDC aggregate (12-04\u219212-05), 1d",
+      "cdc_supplement": true
     }
   ],
   "cumulative_national": [
@@ -3990,18 +3997,18 @@
   "upstream_commit": "e6eef925",
   "upstream_built_at": "2026-12-07T12:26:10+00:00",
   "cdc_update": {
-    "date": "2026-12-04",
-    "date_drc": "2026-12-04",
-    "date_uganda": "2026-12-04",
+    "date": "2026-12-05",
+    "date_drc": "2026-12-05",
+    "date_uganda": "2026-12-05",
     "date_france": null,
-    "confirmed_drc": 12668,
-    "confirmed_deaths_drc": 6289,
+    "confirmed_drc": 12758,
+    "confirmed_deaths_drc": 6332,
     "confirmed_uganda": 20,
     "confirmed_deaths_uganda": 2,
     "confirmed_france": 1,
     "confirmed_deaths_france": 0,
-    "total_confirmed": 12699,
-    "total_deaths": 6293,
-    "source": "CDC ebola-case-counts-web-updates.csv (DRC: 2026-12-04, Uganda: 2026-12-04, France: ?)"
+    "total_confirmed": 12789,
+    "total_deaths": 6336,
+    "source": "CDC ebola-case-counts-web-updates.csv (DRC: 2026-12-05, Uganda: 2026-12-05, France: ?)"
   }
 }

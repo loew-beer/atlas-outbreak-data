@@ -1,9 +1,9 @@
 {
   "metadata": {
     "title": "BDBV Outbreak Summary Data",
-    "last_updated": "2026-12-07T21:00:01Z",
+    "last_updated": "2026-12-07T22:00:01Z",
     "sources": {
-      "epidemiological": "CDC situation summary (12-04); WHO DON619 (2026-10-06); INRB-UMIE upstream pipeline",
+      "epidemiological": "CDC situation summary (12-05); WHO DON619 (2026-10-06); INRB-UMIE upstream pipeline",
       "genomic": "Pathoplexus, Virological.org, NCBI GenBank",
       "response": "WHO, MSF, Africa CDC, CDC HAN 00530"
     },
@@ -28,8 +28,8 @@
   },
   "situation": {
     "cases": {
-      "confirmed": 12699,
-      "confirmed_drc": 12668,
+      "confirmed": 12789,
+      "confirmed_drc": 12758,
       "confirmed_uganda": 20,
       "confirmed_france": 1,
       "confirmed_kenya": 9,
@@ -43,8 +43,8 @@
       "confirmed_nigeria": 1
     },
     "deaths": {
-      "confirmed": 6293,
-      "confirmed_drc": 6289,
+      "confirmed": 6336,
+      "confirmed_drc": 6332,
       "confirmed_uganda": 2,
       "confirmed_kenya": 2,
       "confirmed_france": 0,
@@ -62,9 +62,9 @@
       "confirmed_nigeria": 0
     },
     "cfr": {
-      "confirmed_only": 0.4956,
+      "confirmed_only": 0.4954,
       "combined": 0.232,
-      "caveat": "Death proportion: 49.6% (CDC situation summary, as of 2026-12-04: 6,293 deaths / 12,699 confirmed). Right-censored lower bound; outcomes of active cases unknown.",
+      "caveat": "Death proportion: 49.5% (CDC situation summary, as of 2026-12-05: 6,336 deaths / 12,789 confirmed). Right-censored lower bound; outcomes of active cases unknown.",
       "confirmed_only_wilson_lo": 0.4712,
       "confirmed_only_wilson_hi": 0.4922,
       "confirmed_only_scope": "All confirmed cases (DRC+Uganda+France)"
@@ -77,7 +77,7 @@
       "travel_linked": 6,
       "travel_linked_of": 11,
       "travel_linked_don": "WHO DON605",
-      "cdc_date": "2026-12-04",
+      "cdc_date": "2026-12-05",
       "france": {
         "cases": 1,
         "deaths": 0,
