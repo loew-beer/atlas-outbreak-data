@@ -3986,7 +3986,7 @@
     "national_suspected_deaths": 0,
     "zones_reporting": 71
   },
-  "upstream_last_updated": "2026-12-07T11:00:16Z",
-  "upstream_commit": "27898547",
-  "upstream_built_at": "2026-12-07T10:59:48+00:00"
+  "upstream_last_updated": "2026-12-07T13:00:16Z",
+  "upstream_commit": "e6eef925",
+  "upstream_built_at": "2026-12-07T12:26:10+00:00"
 }
