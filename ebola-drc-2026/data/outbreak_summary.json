@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "BDBV Outbreak Summary Data",
-    "last_updated": "2026-12-09T14:00:01Z",
+    "last_updated": "2026-12-09T15:00:01Z",
     "sources": {
       "epidemiological": "CDC situation summary (12-06); WHO DON619 (2026-10-06); INRB-UMIE upstream pipeline",
       "genomic": "Pathoplexus, Virological.org, NCBI GenBank",
@@ -52,7 +52,7 @@
       "etu_deaths_recent": 175,
       "recent_period_total": 482,
       "community_pct": 64,
-      "community_period_source": "WHO DON622 (8\u201320 Oct 2026)",
+      "community_period_source": "WHO DON622 (8–20 Oct 2026)",
       "probable_uganda": 1,
       "suspected_drc_moh": 220,
       "suspected_drc_moh_note": "Minimum estimate: DRC MoH reports >220 (at least 220)",
@@ -97,16 +97,16 @@
         "cases": 9,
         "imported": 1,
         "local": 8,
-        "deaths": 1,
-        "as_of": "2026-10-20",
+        "deaths": 2,
+        "as_of": "2026-11-17",
         "confirmed_date": "2026-10-08",
         "patient": "Case 1 travelled from DRC via Uganda to Nairobi and died in isolation (reported 2026-10-06). Further cases were relatives or healthcare providers in close contact with case 1; all were in quarantine when diagnosed; all in Nairobi.",
         "contacts_in_quarantine": 135,
         "contacts_identified": 135,
         "community_transmission": false,
-        "source": "Kenya MoH; WHO DON622 (2026-10-20)",
+        "source": "WHO DON630 (2026-11-20)",
         "note": "Kenya MoH reports no community spread.",
-        "local_desc": "contacts of case 1 (4 family members, 4 health and care workers), all in quarantine when diagnosed",
+        "local_desc": "contacts of case 1 (4 family members, 4 health and care workers); all hospitalised cases recovered (last discharged 11 Nov), 42-day countdown underway",
         "travellers_screened": 709093
       },
       "netherlands": {
@@ -126,16 +126,19 @@
         "cases": 1,
         "deaths": 0,
         "imported": 1,
-        "as_of": "2026-10-20",
+        "as_of": "2026-11-17",
         "confirmed_date": "2026-10-20",
         "patient": "Woman who travelled from Uganda, arrived in Abuja on 3 Oct, symptom onset 7 Oct, sought care at a private facility in Abuja on 11 Oct; Bundibugyo virus confirmed 20 Oct. In isolation, receiving care.",
         "contacts_monitored": 44,
         "source_of_infection": "under investigation",
-        "source": "Nigeria via WHO AFRO (2026-10-20); UN News (2026-10-21)",
+        "source": "WHO DON630 (2026-11-20)",
         "urls": [
           "https://afro.who.int/countries/nigeria/news/nigeria-confirms-imported-case-ebola-bundibugyo-virus-disease",
-          "https://news.un.org/en/story/2026/10/1168637"
-        ]
+          "https://news.un.org/en/story/2026/10/1168637",
+          "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
+        ],
+        "status": "recovered",
+        "medevac": "Medically evacuated to Geneva, Switzerland on 26 Oct; recovered and discharged 11 Nov after two negative PCR tests"
       }
     },
     "trend": "INCREASING",
@@ -151,11 +154,10 @@
       "confirmed_netherlands": 0
     },
     "contacts_24h": {
-      "monitored": 24017,
-      "requiring_followup": 30130,
-      "coverage_pct": 79.7,
-      "as_of": "2026-10-20",
-      "source": "WHO DON622"
+      "coverage_pct": 81,
+      "as_of": "2026-12-02",
+      "source": "WHO DON632",
+      "definition": "average daily proportion of contacts seen over the previous 21 days"
     }
   },
   "temporal": {
@@ -337,6 +339,48 @@
         "type": "intervention",
         "source": "CEPI",
         "url": "https://cepi.net/first-participant-vaccinated-pivotal-phase-23-bundibugyo-vaccine-trial-drc"
+      },
+      {
+        "date": "2026-11-06",
+        "event": "WHO DON625: 10,668 confirmed DRC, 5,198 deaths (data 3 Nov)",
+        "type": "milestone",
+        "source": "WHO DON625",
+        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625"
+      },
+      {
+        "date": "2026-11-17",
+        "event": "WHO rapid risk assessment v5: very high in DRC; high for Kenya, Nigeria and well-connected countries",
+        "type": "milestone",
+        "source": "WHO DON632",
+        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+      },
+      {
+        "date": "2026-11-18",
+        "event": "WHO Director-General confirms the outbreak remains a PHEIC; updated Temporary Recommendations 25 Nov",
+        "type": "milestone",
+        "source": "WHO DON632",
+        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+      },
+      {
+        "date": "2026-11-20",
+        "event": "WHO DON630: 11,613 confirmed DRC, 5,678 deaths (data 17 Nov). Kenya 9 cases, 2 deaths, all recovered cases discharged; Nigeria case recovered after medevac to Geneva",
+        "type": "milestone",
+        "source": "WHO DON630",
+        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
+      },
+      {
+        "date": "2026-11-30",
+        "event": "ChAdOx1 BDBV (Oxford/Serum Institute) enters the TUMAINI trial: first Bundibugyo-specific vaccine in efficacy testing",
+        "type": "intervention",
+        "source": "CEPI",
+        "url": "https://cepi.net/first-vaccine-designed-bundibugyo-ebolavirus-begins-efficacy-testing-drc"
+      },
+      {
+        "date": "2026-12-04",
+        "event": "WHO DON632: 12,550 confirmed DRC, 6,209 deaths, CFR 49.5%, 69 HZ in 8 provinces (44 with active transmission). North Kivu leads the last 21 days (671 cases, 57% of new deaths). Contact follow-up 81% (21-day average).",
+        "type": "milestone",
+        "source": "WHO DON632",
+        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
       }
     ]
   },
@@ -345,8 +389,8 @@
       "provinces": [
         {
           "name": "Ituri",
-          "cases": 7040,
-          "deaths": 3271,
+          "cases": 8341,
+          "deaths": 3946,
           "health_zones_count": 28,
           "health_zones": [
             "Bunia",
@@ -358,13 +402,13 @@
           ],
           "status": "epicenter",
           "population_estimate": 5200000,
-          "source": "WHO DON622",
-          "as_of": "2026-10-20"
+          "source": "WHO DON632",
+          "as_of": "2026-12-02"
         },
         {
           "name": "Nord-Kivu",
-          "cases": 2146,
-          "deaths": 1199,
+          "cases": 3473,
+          "deaths": 1972,
           "health_zones_count": 17,
           "health_zones": [
             "Butembo",
@@ -378,8 +422,8 @@
           "note": "Province case allocation is a working estimate, not official confirmed count. Goma-specific status requires verification from DRC MOH/WHO subnational data.",
           "population_estimate": 8900000,
           "cfr_note": "57.7%",
-          "source": "WHO DON622",
-          "as_of": "2026-10-20"
+          "source": "WHO DON632",
+          "as_of": "2026-12-02"
         },
         {
           "name": "Sud-Kivu",
@@ -391,38 +435,38 @@
           ],
           "status": "limited",
           "population_estimate": 6500000,
-          "source": "Africa CDC Sitrep #132",
-          "as_of": "2026-10-02",
+          "source": "WHO DON632",
+          "as_of": "2026-12-02",
           "note": "Previously listed as 40 cases / 11 deaths without a source; corrected 2026-10-18 to Africa CDC #132. CDC: no confirmed case since 2026-05-29."
         },
         {
-          "name": "Haut-U\u00e9l\u00e9",
-          "cases": 421,
-          "deaths": 183,
+          "name": "Haut-Uélé",
+          "cases": 589,
+          "deaths": 246,
           "status": "expanding",
           "health_zones_count": 7,
           "population_estimate": 1700000,
-          "source": "WHO DON622",
-          "as_of": "2026-10-20"
+          "source": "WHO DON632",
+          "as_of": "2026-12-02"
         },
         {
           "name": "Tshopo",
-          "cases": 76,
-          "deaths": 27,
+          "cases": 119,
+          "deaths": 38,
           "status": "expanding",
           "health_zones_count": 7,
           "population_estimate": 2600000,
-          "source": "WHO DON622",
-          "as_of": "2026-10-20"
+          "source": "WHO DON632",
+          "as_of": "2026-12-02"
         },
         {
-          "name": "Bas-U\u00e9l\u00e9",
+          "name": "Bas-Uélé",
           "status": "expanding",
           "health_zones_count": 3,
           "population_estimate": 1100000,
-          "source": "Africa CDC Sitrep #132",
-          "as_of": "2026-10-02",
-          "cases": 10,
+          "source": "WHO DON632",
+          "as_of": "2026-12-02",
+          "cases": 13,
           "deaths": 4
         },
         {
@@ -435,16 +479,16 @@
           "status": "new",
           "note": "First case reported 2026-09-10 (Bulu HZ). 7th affected province.",
           "population_estimate": 1200000,
-          "source": "Africa CDC Sitrep #132",
-          "as_of": "2026-10-02",
+          "source": "WHO DON632",
+          "as_of": "2026-12-02",
           "deaths": 1
         },
         {
           "name": "Nord-Ubangi",
-          "cases": 3,
+          "cases": 10,
           "deaths": 1,
-          "source": "WHO DON622",
-          "as_of": "2026-10-20"
+          "source": "WHO DON632",
+          "as_of": "2026-12-02"
         }
       ],
       "reported_unconfirmed": []
@@ -610,5 +654,5 @@
     }
   ],
   "last_updated": "2026-10-08T12:00:00Z",
-  "primary_source": "CDC situation summary (as of 2026-10-14, revised); WHO DON622 (2026-10-23)"
+  "primary_source": "CDC situation summary (as of 2026-12-06); WHO DON632 (2026-12-04)"
 }
