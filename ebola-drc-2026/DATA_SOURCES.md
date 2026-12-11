@@ -3,7 +3,7 @@ title: "Ebola DRC 2026 — data sources"
 project: ebola-drc-2026
 type: sources
 generated_by: sources_list.py
-updated: 2026-12-10 22:00 UTC
+updated: 2026-12-11 06:00 UTC
 ---
 
 # Data sources — Ebola (Bundibugyo) DRC 2026
@@ -64,10 +64,14 @@ Published snapshots only; definitions differ by source, so they are not joined i
 | PARTNERS trial (MBP134, remdesivir) | Enrolling since 2026-07-02; no results published |  | [Science](https://www.science.org/content/article/first-ever-treatment-trial-ebola-bundibugyo-kicks-congo) |
 | Ervebo ring-vaccination trial (cross-protection) | Phase 3, 70,000 doses made available; no efficacy results published. Evidence for cross-protection is limited |  | [Al Jazeera; medRxiv meta-analysis](https://www.aljazeera.com/news/2026/8/7/ebola-cases-top-4000-in-drc-as-who-urges-ervebo-vaccine-trial) |
 
-## Reviewed literature and reports (86 approved)
+## Reviewed literature and reports (90 approved)
 
 Found by the twice-weekly scan (UN News, MSF, Europe PMC) and approved by a person before use.
 
+- 2026-12-08: [Ebola patients treated under gunfire as violence threatens DR Congo response](https://news.un.org/feed/view/en/story/2026/12/1168959) — UN News
+- 2026-12-07: [Responding to the 2026 Ebola Outbreak Caused by Bundibugyo Virus](https://doi.org/10.1177/00333549261502719) — Public health reports (Washington, D.C. : 1974)
+- 2026-12-04: [Anticipatory discovery of entry inhibitors against emerging viruses guided by viral phylogeny](https://doi.org/10.1126/sciadv.aej0992) — Science advances
+- 2026-12-03: [Uptake and Associated Factors of the Second Dose of Measles-Rubella Vaccine Among Children Aged 18-23 Months with Documented Vaccination Cards in Uganda, August-September 2024](https://doi.org/10.1007/s44197-026-00663-3) — Journal of epidemiology and global health
 - 2026-11-26: [Ebola disease survivors share their stories](https://www.msf.org/ebola-disease-survivors-share-their-stories) — MSF
 - 2026-11-26: [DR Congo: Peacekepers step up civilian protection amid fighting in Ituri](https://news.un.org/feed/view/en/story/2026/11/1168883) — UN News
 - 2026-11-25: [Ebola virus-based antibody products cross-neutralize 2026 Bundibugyo virus glycoprotein](https://doi.org/10.1038/s41564-026-02563-5) — Nature microbiology
