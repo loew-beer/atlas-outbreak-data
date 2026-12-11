@@ -3849,5 +3849,20 @@
     "national_confirmed_deaths": 6495,
     "national_suspected_deaths": 0,
     "zones_reporting": 71
+  },
+  "cdc_update": {
+    "date": "2026-12-09",
+    "date_drc": "2026-12-09",
+    "date_uganda": "2026-12-09",
+    "date_france": null,
+    "confirmed_drc": 13037,
+    "confirmed_deaths_drc": 6495,
+    "confirmed_uganda": 20,
+    "confirmed_deaths_uganda": 2,
+    "confirmed_france": 1,
+    "confirmed_deaths_france": 0,
+    "total_confirmed": 13068,
+    "total_deaths": 6499,
+    "source": "CDC ebola-case-counts-web-updates.csv (DRC: 2026-12-09, Uganda: 2026-12-09, France: ?)"
   }
 }
